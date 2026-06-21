@@ -1,0 +1,27 @@
+# Archivos temporales de R/RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Datos crudos descargados automáticamente desde GEO
+# Se ignoran porque pueden ser pesados y se pueden volver a descargar con el script.
+GSE160299_DESeq2_analysis/data_raw/
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+
+# Cachés y temporales
+.cache/
+tmp/
+temp/
+
+# Mantener resultados y figuras si se desean subir al repositorio.
+# La gráfica solicitada se genera en:
+# GSE160299_DESeq2_analysis/figures/15_geo2r_style_volcano.png
